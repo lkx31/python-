@@ -1,0 +1,21 @@
+import numpy as np
+#创建一个示例数组三行四列
+arr=np.array([[1,2,3,4],[5,6,7,8],[9,10,11,12]])
+print(arr)
+#索引
+print("第一个数据：",arr[0,0])
+print("最后一行：",arr[-1,:])
+print("最后一行：",arr[-1])
+print("第二列：",arr[:,1])
+#切片
+print(arr)
+#前两行
+print("*"*20)
+print(arr[:2,:])
+#前两行两列
+print(arr[:2,:2])
+#行和列都隔一个取一个
+print(arr[::2,::2])
+bool_index=arr>5
+print(bool_index)
+print(arr[bool_index])
