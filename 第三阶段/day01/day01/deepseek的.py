@@ -1,7 +1,7 @@
 from openai import OpenAI
 import os
 client = OpenAI(
-    api_key=os.getenv("DASHSCOPE_API_KEY"),
+    api_key=os.getenv("DeepSeek API Key"),
     base_url="https://api.deepseek.com"
 )
 
